@@ -1,0 +1,13 @@
+{
+  "name": "segmented-switch",
+  "version": "1.0.0",
+  "description": "An accessible two-option switch with a centred two-line message that never shifts sideways. Slide and swap variants. No dependencies.",
+  "main": "src/segmented-switch.js",
+  "style": "src/segmented-switch.css",
+  "files": ["src"],
+  "keywords": ["switch", "toggle", "segmented-control", "accessibility", "aria-pressed", "ui", "design-engineering"],
+  "author": "Elena de Gregorio (https://edegregorio.com)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/elenadeG/segmented-switch.git" },
+  "homepage": "https://elenadeg.github.io/segmented-switch/demo/"
+}

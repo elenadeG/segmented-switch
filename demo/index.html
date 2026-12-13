@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>segmented-switch · a two-option switch that never shifts</title>
+<meta name="description" content="An accessible two-option switch with a centred two-line message. The control never shifts sideways when the text changes. Slide and swap variants. No dependencies.">
+<link rel="stylesheet" href="../src/segmented-switch.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ECEEE9,#0E1317);--card:light-dark(#FFFFFF,#151C21);--line:light-dark(#C6CCC5,#2A353D);--ink:light-dark(#0C1822,#E9ECE7);--ink-2:light-dark(#4C5961,#A3AEB5)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1000px;margin:0 auto;padding:clamp(24px,6vw,72px) clamp(16px,4vw,40px)}
+h1{font-size:clamp(2rem,1.2rem + 4vw,3.4rem);line-height:1.05;margin:0 0 12px;letter-spacing:-.02em}
+.lead{color:var(--ink-2);max-width:62ch;margin:0 0 36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.demo{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 20px 22px}
+.demo h2{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;margin:0 0 22px;color:var(--ink-2);font-weight:600}
+.seg-switch-wrap{--seg-track:light-dark(#F1F1F1,#1E272E);--seg-ink:var(--ink);--seg-muted:var(--ink-2)}
+footer{margin-top:48px;color:var(--ink-2);font-size:.9rem}
+a{color:inherit}
+</style>
+</head>
+<body>
+<main>
+  <h1>A switch that<br>never shifts.</h1>
+  <p class="lead">Two options and a message underneath. The message is always centred on two lines with a fixed height, so the switch stays exactly where it is when the text changes. Keyboard: Tab and the arrow keys. Reduced motion is respected.</p>
+  <div class="grid">
+    <section class="demo">
+      <h2>slide · the pill moves between options</h2>
+      <div class="seg-switch-wrap" data-seg-wrap>
+        <div class="seg-switch" data-seg-switch role="group" aria-label="Show">
+          <button type="button" aria-pressed="true" data-value="me" data-title="Your day:" data-text="in at 08:04, lunch at 13:31.">Me</button>
+          <button type="button" aria-pressed="false" data-value="team" data-title="Your team:" data-text="4 in the office, 3 remote, 1 on leave.">My team</button>
+        </div>
+        <p class="seg-switch__message" data-seg-message aria-live="polite"></p>
+      </div>
+    </section>
+    <section class="demo">
+      <h2>swap · the pill stays, the label changes</h2>
+      <div class="seg-switch-wrap" data-seg-wrap>
+        <div class="seg-switch" data-seg-switch data-variant="swap" role="group" aria-label="Show">
+          <button type="button" aria-pressed="true" data-value="me" data-title="Your day:" data-text="in at 08:04, lunch at 13:31.">Me</button>
+          <button type="button" aria-pressed="false" data-value="team" data-title="Your team:" data-text="4 in the office, 3 remote, 1 on leave.">My team</button>
+        </div>
+        <p class="seg-switch__message" data-seg-message aria-live="polite"></p>
+      </div>
+    </section>
+  </div>
+  <footer>segmented-switch · MIT · <a href="https://github.com/elenadeG/segmented-switch">github.com/elenadeG/segmented-switch</a> · by <a href="https://edegregorio.com">Elena de Gregorio</a></footer>
+</main>
+<script src="../src/segmented-switch.js"></script>
+<script>segmentedSwitch.all();</script>
+</body>
+</html>
