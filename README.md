@@ -17,7 +17,9 @@ Features:
 - The indicator only animates `transform`. Reduced motion is respected.
 - Themeable with CSS custom properties.
 
-Built for **GAME Staff**, an employee platform for ~230 stores, where one component let a store coordinator switch between their own day and their team's view without a second app.
+## Origin
+
+I designed and built this switch for **GAME Staff**, the employee platform I designed and coded in Angular for GAME España (head office, logistics and ~230 stores). A store coordinator is also an employee: one component let them switch between their own day and their team's view without a second app. I later rebuilt it for the lab in my portfolio. This repository is a clean, dependency-free rewrite, published as open source in December 2026. It contains no GAME code.
 
 ## Install
 
@@ -82,4 +84,4 @@ MIT © Elena de Gregorio
 
 ### En castellano
 
-Conmutador accesible de dos opciones («Yo / Mi equipo») con un mensaje centrado en dos líneas debajo. El mensaje tiene altura fija y siempre está centrado, así que **el conmutador no se desplaza a los lados cuando cambia el texto**. Dos variantes: **slide** (la píldora pasa de una opción a otra) y **swap** (la píldora se queda fija y solo cambia la etiqueta). Sin dependencias, con teclado y lector de pantalla, y respeta el movimiento reducido. [Ver la demo →](https://elenadeg.github.io/segmented-switch/demo/)
+Lo diseñé y construí para GAME Staff y después lo rehíce para mi portfolio; esta es una versión limpia, sin código de GAME, publicada como open source. Conmutador accesible de dos opciones («Yo / Mi equipo») con un mensaje centrado en dos líneas debajo. El mensaje tiene altura fija y siempre está centrado, así que **el conmutador no se desplaza a los lados cuando cambia el texto**. Dos variantes: **slide** (la píldora pasa de una opción a otra) y **swap** (la píldora se queda fija y solo cambia la etiqueta). Sin dependencias, con teclado y lector de pantalla, y respeta el movimiento reducido. [Ver la demo →](https://elenadeg.github.io/segmented-switch/demo/)
